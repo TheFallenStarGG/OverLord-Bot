@@ -24,12 +24,13 @@ module.exports = {
   BLOCKED_MODELS: ['content-safety', 'guard'],
 
   // Files that are kept separately for every server (see lib/storage.js)
-  SCOPED_FILES: ['moderation', 'modifiers', 'world', 'economy', 'lottery', 'ranked', 'stocks', 'weather', 'muscle', 'companies', 'realm', 'tournament', 'seasons', 'optout', 'antiraid', 'nicklock'],
+  SCOPED_FILES: ['moderation', 'modifiers', 'world', 'economy', 'lottery', 'ranked', 'stocks', 'weather', 'muscle', 'companies', 'realm', 'tournament', 'seasons', 'optout', 'antiraid', 'nicklock', 'troll'],
   
   // Saved data files (kept in the same folder as index.js)
   FILES: {
     antiraid: path.join(__dirname, 'antiraid.json'),
     nicklock: path.join(__dirname, 'nicklock.json'),
+    troll: path.join(__dirname, 'troll.json'),
     moderation: path.join(__dirname, 'moderation.json'),
     modifiers: path.join(__dirname, 'modifiers.json'),
     world: path.join(__dirname, 'world.json'),
